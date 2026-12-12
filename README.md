@@ -2,13 +2,22 @@
 
 ## ICT Applications Developer | Technical Support Professional
 
-I am an ICT Applications Development professional with a strong foundation in software development, systems analysis, database design, mobile computing, and technical support.
-
-With over 4 years of technical support experience and a completed Diploma in ICT: Applications Development, I am passionate about building practical technology solutions that solve real-world problems.
+Passionate technology professional with a completed Diploma in ICT: Applications Development and over 4 years of experience in technical support and customer service. I enjoy building practical software solutions, solving technical problems, and continuously expanding my knowledge in software development, cloud technologies, and cybersecurity.
 
 ---
 
-## 👨‍💻 Technical Skills
+## 👨‍💻 About Me
+
+- 🎓 Diploma in ICT: Applications Development
+- 💼 4+ years Technical Support experience
+- 💻 Software Developer and Technology Enthusiast
+- ☁️ Learning and exploring Microsoft Azure
+- 🔐 Aspiring Cybersecurity Professional
+- 📍 KwaZulu-Natal, South Africa
+
+---
+
+## 🚀 Technical Skills
 
 ### Programming Languages
 - C#
@@ -18,6 +27,7 @@ With over 4 years of technical support experience and a completed Diploma in ICT
 - HTML5
 - CSS3
 - XML
+- JSON
 
 ### Frameworks & Technologies
 - ASP.NET MVC
@@ -25,15 +35,21 @@ With over 4 years of technical support experience and a completed Diploma in ICT
 - .NET Framework
 - Entity Framework
 - Razor Pages
-- Android SDK
-- Android Studio
+- RESTful APIs
+- API Integration
 
 ### Database Technologies
 - Microsoft SQL Server
-- Relational Database Design
-- Database Administration
+- Database Design
+- Relational Database Management Systems (RDBMS)
 
-### Software Engineering
+### Cloud & Deployment
+- Microsoft Azure
+- Application Deployment
+- Cloud Computing Fundamentals
+- CI/CD Concepts
+
+### Systems Development
 - Systems Analysis & Design
 - UML Modelling
 - SDLC
@@ -41,82 +57,94 @@ With over 4 years of technical support experience and a completed Diploma in ICT
 - Debugging
 - Requirements Analysis
 
+### Technical Support
+- Hardware Troubleshooting
+- Software Troubleshooting
+- IT Support
+- Desktop Support
+- Microsoft 365
+- Windows Support
+- Device Diagnostics
+- Printer Support
+- End-User Support
+- Customer Service
+
+### Development Tools
+- Visual Studio
+- VS Code
+- Android Studio
+- Git
+- GitHub
+
 ---
 
-## 🚀 Featured Projects
+# Featured Projects
 
-### UrbanHub Grooming
-An appointment booking and business management platform designed for grooming service providers.
+## UrbanHub Grooming 🚧
 
-**Focus Areas**
-- System Design
-- Database Development
-- Business Process Automation
-- User Experience
-- Appointment Management
-
-**Status:** Active Development
-
----
-
-### Student Management System
-A database-driven application developed using C#, ASP.NET MVC and SQL Server.
+A grooming business management and appointment booking platform designed to simplify scheduling, customer management, and business operations.
 
 **Technologies**
+- ASP.NET Core
+- SQL Server
+- HTML
+- CSS
+- JavaScript
+- RESTful APIs
+
+**Status**
+- Active Development
+
+---
+
+## Student Management System
+
+Database-driven academic management solution developed using:
+
 - C#
 - ASP.NET MVC
 - SQL Server
 
 ---
 
-### Mobile Application Project
-Android application developed using Java, XML and Android Studio.
+## Mobile Application Project
 
-**Technologies**
+Android application developed using:
+
 - Java
 - XML
 - Android Studio
 
 ---
 
-### Database Design Project
-Designed, normalised and implemented relational databases using Microsoft SQL Server.
+## Database Design Project
 
-**Technologies**
+Designed and implemented relational databases using:
+
 - SQL
 - Microsoft SQL Server
 
 ---
 
-## 🎯 Career Interests
+## 🌱 Current Focus
 
-- Software Development
-- Systems Development
-- ICT Solutions
-- Cybersecurity
 - Full Stack Development
-- Technical Support
-- Business Technology Solutions
-
----
-
-## 🌱 Currently Learning
-
 - ASP.NET Core
-- Modern Web Development
-- Cybersecurity Fundamentals
-- Cloud Technologies
+- RESTful APIs
+- Microsoft Azure
+- Cybersecurity
+- Software Architecture
 
 ---
 
 ## 📫 Connect With Me
 
-📍 Durban, KwaZulu-Natal, South Africa
-
 📧 mthethwaluthando808@gmail.com
 
 📱 072 651 7441
 
+🔗 GitHub: github.com/Luthando030914
+
 ---
 
-> "Technology is most powerful when it solves real problems for real people."
+> "Building technology solutions that solve real-world problems."
